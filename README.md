@@ -1,7 +1,7 @@
-# Computer Vision Roadmap: 7 Tested Projects
+# Computer Vision Roadmap: 8 Tested Projects
 
 The code that goes with the **Computer Vision Roadmap** from [@entrenology](https://instagram.com/entrenology).
-Seven small projects take you from "an image is a grid of numbers" to detecting 80 kinds of objects with YOLO.
+Eight small projects take you from "an image is a grid of numbers" to detecting 80 kinds of objects with YOLO and tracking people through a video.
 Every script runs on a normal laptop, without a GPU, and prints exactly what it found.
 
 ![YOLO detection example](docs/yolo.jpg)
@@ -29,6 +29,7 @@ Python 3.10 or newer. Each project saves its pictures into its own `output/` fol
 | 5 | Camera calibration | Measure focal length and lens distortion with a chessboard | `python 05_camera_calibration/calibrate.py` |
 | 6 | Your first CNN | Train a convolutional network on handwritten digits | `python 06_cnn_digits/train_cnn.py` |
 | 7 | YOLO detection | Detect 80 COCO classes in a photo or live webcam | `python 07_yolo_detection/detect.py` |
+| 8 | Tracking | Give every person an ID, draw their paths and count line crossings | `python 08_tracking/track.py` |
 
 ### What you should see
 
@@ -41,6 +42,7 @@ These are the real outputs from our test run:
 - **Project 5:** the chessboard is found in 13 of 13 photos, with a reprojection error of about 0.41 pixels.
 - **Project 6:** the CNN reaches about 97% accuracy on 360 digits it has never seen.
 - **Project 7:** YOLO26n finds 4 people and 1 bus in the sample photo.
+- **Project 8:** 795 frames of a street video, 38 tracks longer than one second and 15 line crossings. One person can get a new ID after walking behind something, which is the main problem real tracking systems work on.
 
 | Edges | Counting | Finding |
 |---|---|---|
@@ -55,6 +57,6 @@ These are the real outputs from our test run:
 ## Credits
 
 Sample images in `data/` come from the [OpenCV samples](https://github.com/opencv/opencv/tree/4.x/samples/data) (Apache 2.0).
-The YOLO sample photo and model weights are downloaded from [Ultralytics](https://github.com/ultralytics/assets) when you run Project 7.
+The YOLO sample photo and model weights are downloaded from [Ultralytics](https://github.com/ultralytics/assets) when you run Projects 7 and 8, and the street video comes from the OpenCV samples.
 
 MIT License. Built by [@entrenology](https://instagram.com/entrenology).

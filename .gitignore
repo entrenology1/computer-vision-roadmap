@@ -5,3 +5,5 @@ __pycache__/
 bus.jpg
 .env
 secrets.py
+vtest.avi
+yolo26n.pt

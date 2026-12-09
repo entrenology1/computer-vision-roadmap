@@ -6,6 +6,10 @@ Every script runs on a normal laptop, without a GPU, and prints exactly what it 
 
 ![YOLO detection example](docs/yolo.jpg)
 
+## Free guide
+
+The full 60-day plan is in [The-Computer-Vision-Roadmap-Guide.pdf](The-Computer-Vision-Roadmap-Guide.pdf): 8 pages, every stage explained step by step, with the books and links behind it.
+
 ## Setup (about 5 minutes)
 
 ```bash
